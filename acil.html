@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <title>dijital alem — Acil Yardım</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-shell" id="app">
+    <main class="page page-acil">
+      <header class="acil-header">
+        <a class="icon-btn" href="index.html" aria-label="Ana Sayfa'ya dön">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M14.5 5.5 8 12l6.5 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <div class="acil-header-copy">
+          <h1>Acil Yardım</h1>
+          <p>Acil durumlarda hızlı çözüm</p>
+        </div>
+        <button class="icon-btn bell" type="button" aria-label="Bildirimler">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6.5 9.5a5.5 5.5 0 0 1 11 0c0 3.2.9 4.6 1.5 5.5H5c.6-.9 1.5-2.3 1.5-5.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M10 18.5a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="notif-dot" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <section class="acil-hero" aria-label="Acil durumda yanınızdayız">
+        <picture>
+          <source
+            type="image/webp"
+            srcset="assets/acil-yardim/banner-acil-1x.webp 361w, assets/acil-yardim/banner-acil.webp 722w"
+            sizes="361px"
+          />
+          <img src="assets/acil-yardim/banner-acil.jpg" alt="Acil durumda yanınızdayız! En yakın hizmetlere anında ulaşın." width="361" height="132" />
+        </picture>
+        <button class="acil-loc-card" type="button" id="useLocation" aria-label="Konumumu kullan">
+          <span class="acil-loc-top">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" fill="#fff"/>
+              <circle cx="12" cy="10" r="2.2" fill="#c10e12"/>
+            </svg>
+            <span>Konumumu Kullan</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="acil-loc-place" id="locPlace">Aksaray</span>
+          <span class="acil-loc-acc" id="locAcc">Doğruluk: ±50 m</span>
+        </button>
+      </section>
+
+      <section class="acil-chips" aria-label="Acil hizmet özellikleri">
+        <article class="acil-chip">
+          <picture>
+            <source type="image/webp" srcset="assets/acil-yardim/icon-247-1x.webp 1x, assets/acil-yardim/icon-247.webp 2x" />
+            <img src="assets/acil-yardim/icon-247.jpg" alt="" width="28" height="28" />
+          </picture>
+          <strong>7/24 Hizmet</strong>
+          <span>Her zaman yanınızdayız</span>
+        </article>
+        <article class="acil-chip">
+          <picture>
+            <source type="image/webp" srcset="assets/acil-yardim/icon-location-1x.webp 1x, assets/acil-yardim/icon-location.webp 2x" />
+            <img src="assets/acil-yardim/icon-location.jpg" alt="" width="28" height="28" />
+          </picture>
+          <strong>En Yakın</strong>
+          <span>Konuma göre hızlı çözümler</span>
+        </article>
+        <article class="acil-chip">
+          <picture>
+            <source type="image/webp" srcset="assets/acil-yardim/icon-quick-1x.webp 1x, assets/acil-yardim/icon-quick.webp 2x" />
+            <img src="assets/acil-yardim/icon-quick.jpg" alt="" width="28" height="28" />
+          </picture>
+          <strong>Hızlı Ulaşım</strong>
+          <span>Ortalama 15 dk içinde kapınızda</span>
+        </article>
+        <article class="acil-chip">
+          <picture>
+            <source type="image/webp" srcset="assets/acil-yardim/icon-shield-1x.webp 1x, assets/acil-yardim/icon-shield.webp 2x" />
+            <img src="assets/acil-yardim/icon-shield.jpg" alt="" width="28" height="28" />
+          </picture>
+          <strong>Güvenilir Hizmet</strong>
+          <span>Doğrulanmış profesyoneller</span>
+        </article>
+      </section>
+
+      <section aria-labelledby="acil-hizmetler-title">
+        <div class="acil-list-head">
+          <h2 id="acil-hizmetler-title">Acil Hizmetler</h2>
+          <a href="#acil-hizmetler-list" class="link-more">Tümünü Gör ></a>
+        </div>
+        <div class="acil-list" id="acil-hizmetler-list">
+          <article class="acil-item">
+            <span class="acil-item-ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="8.2" cy="12" r="3.4" stroke="#ef1d2a" stroke-width="2"/>
+                <path d="M11.4 12H20v2.2h-2.1V16H16v-1.8h-1.6V16H12.4v-4Z" fill="#ef1d2a"/>
+              </svg>
+            </span>
+            <div class="acil-item-body">
+              <h3>Çilingir</h3>
+              <p>Kapı açma, kilit değişimi, anahtar hizmetleri</p>
+              <div class="acil-meta">
+                <span class="acil-open">Açık</span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8v4.2L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  2 dk
+                </span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+                  1.1 km
+                </span>
+              </div>
+            </div>
+            <a class="acil-call" href="tel:+903820000001">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.1-1.9 1.2a12.4 12.4 0 0 0 6.3 6.3l1.2-1.9 3.1 1.2v3.1c0 .9-.7 1.7-1.6 1.8A16.8 16.8 0 0 1 3.4 5.4c.1-.9.9-1.6 1.8-1.6Z" fill="#fff"/></svg>
+              Ara
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="acil-item">
+            <span class="acil-item-ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8" stroke="#ef1d2a" stroke-width="2"/>
+                <circle cx="12" cy="12" r="3" stroke="#ef1d2a" stroke-width="2"/>
+                <path d="M12 4v3M12 17v3M4 12h3M17 12h3" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="acil-item-body">
+              <h3>Oto Lastik</h3>
+              <p>Lastik tamiri, değişimi, yol yardımı</p>
+              <div class="acil-meta">
+                <span class="acil-open">Açık</span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8v4.2L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  8 dk
+                </span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+                  2.3 km
+                </span>
+              </div>
+            </div>
+            <a class="acil-call" href="tel:+903820000002">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.1-1.9 1.2a12.4 12.4 0 0 0 6.3 6.3l1.2-1.9 3.1 1.2v3.1c0 .9-.7 1.7-1.6 1.8A16.8 16.8 0 0 1 3.4 5.4c.1-.9.9-1.6 1.8-1.6Z" fill="#fff"/></svg>
+              Ara
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="acil-item">
+            <span class="acil-item-ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M3.5 15.5h11.2V8.8H8.2L3.5 12.2v3.3Z" fill="#ef1d2a"/>
+                <path d="M14.7 11.2H20l.8 2.2v2.1h-6.1v-4.3Z" fill="#ef1d2a"/>
+                <circle cx="7.2" cy="16.6" r="1.7" fill="#ef1d2a"/>
+                <circle cx="16.8" cy="16.6" r="1.7" fill="#ef1d2a"/>
+              </svg>
+            </span>
+            <div class="acil-item-body">
+              <h3>Çekici</h3>
+              <p>Araç çekici, kurtarma, yol yardımı</p>
+              <div class="acil-meta">
+                <span class="acil-open">Açık</span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8v4.2L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  12 dk
+                </span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+                  3.2 km
+                </span>
+              </div>
+            </div>
+            <a class="acil-call" href="tel:+903820000003">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.1-1.9 1.2a12.4 12.4 0 0 0 6.3 6.3l1.2-1.9 3.1 1.2v3.1c0 .9-.7 1.7-1.6 1.8A16.8 16.8 0 0 1 3.4 5.4c.1-.9.9-1.6 1.8-1.6Z" fill="#fff"/></svg>
+              Ara
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="acil-item">
+            <span class="acil-item-ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="6" y="7" width="12" height="12" rx="2" stroke="#ef1d2a" stroke-width="2"/>
+                <path d="M9 7V5.5h6V7M12 10.2v5.6M9.4 13h5.2" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="acil-item-body">
+              <h3>Akü Takviye</h3>
+              <p>Akü bitmesi, takviye, değişim</p>
+              <div class="acil-meta">
+                <span class="acil-open">Açık</span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8v4.2L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  10 dk
+                </span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+                  2.8 km
+                </span>
+              </div>
+            </div>
+            <a class="acil-call" href="tel:+903820000004">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.1-1.9 1.2a12.4 12.4 0 0 0 6.3 6.3l1.2-1.9 3.1 1.2v3.1c0 .9-.7 1.7-1.6 1.8A16.8 16.8 0 0 1 3.4 5.4c.1-.9.9-1.6 1.8-1.6Z" fill="#fff"/></svg>
+              Ara
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="acil-item">
+            <span class="acil-item-ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3.8c3.4 4.2 6.2 7.1 6.2 10.3A6.2 6.2 0 0 1 12 20.4 6.2 6.2 0 0 1 5.8 14.1C5.8 10.9 8.6 8 12 3.8Z" fill="#ef1d2a"/>
+              </svg>
+            </span>
+            <div class="acil-item-body">
+              <h3>Tesisatçı</h3>
+              <p>Su kaçağı, tıkanıklık, tesisat onarım</p>
+              <div class="acil-meta">
+                <span class="acil-open">Açık</span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 8v4.2L15 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  15 dk
+                </span>
+                <span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2" fill="currentColor"/></svg>
+                  3.6 km
+                </span>
+              </div>
+            </div>
+            <a class="acil-call" href="tel:+903820000005">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.1-1.9 1.2a12.4 12.4 0 0 0 6.3 6.3l1.2-1.9 3.1 1.2v3.1c0 .9-.7 1.7-1.6 1.8A16.8 16.8 0 0 1 3.4 5.4c.1-.9.9-1.6 1.8-1.6Z" fill="#fff"/></svg>
+              Ara
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="acil-item">
+            <span class="acil-item-ico" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12a7 7 0 0 1 14 0" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+                <rect x="3.6" y="11.2" width="3.4" height="6.2" rx="1.4" fill="#ef1d2a"/>
+                <rect x="17" y="11.2" width="3.4" height="6.2" rx="1.4" fill="#ef1d2a"/>
+                <path d="M18.6 17.4c0 1.8-1.6 3.2-3.6 3.2h-1.4" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="acil-item-body">
+              <h3>Acil Durum Hattı</h3>
+              <p>Anında destek için bizi arayın</p>
+            </div>
+            <a class="acil-call" href="tel:112">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h3.1l1.2 3.1-1.9 1.2a12.4 12.4 0 0 0 6.3 6.3l1.2-1.9 3.1 1.2v3.1c0 .9-.7 1.7-1.6 1.8A16.8 16.8 0 0 1 3.4 5.4c.1-.9.9-1.6 1.8-1.6Z" fill="#fff"/></svg>
+              Ara
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <nav class="tabbar" aria-label="Ana navigasyon">
+      <a class="tab tab-acil is-active" href="acil.html" aria-current="page">
+        <span class="tab-ico acil" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M7 14h10l1.2 3.5H5.8L7 14Z" fill="#EF4444"/>
+            <path d="M8.5 14 10 7h4l1.5 7" stroke="#EF4444" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M12 4v2.5M8 5.5l1.2 1.8M16 5.5l-1.2 1.8" stroke="#EF4444" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Acil</span>
+      </a>
+      <a class="tab" href="index.html#kesfet">
+        <span class="tab-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m9.2 14.5 1.5-5.3 5.3-1.5-1.5 5.3-5.3 1.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Keşfet</span>
+      </a>
+      <a class="tab tab-home" href="index.html">
+        <span class="home-fab" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4.5 11.2 12 4.8l7.5 6.4V19a1.5 1.5 0 0 1-1.5 1.5h-4.2v-5.2h-3.6V20.5H6A1.5 1.5 0 0 1 4.5 19v-7.8Z" fill="#fff"/>
+          </svg>
+        </span>
+        <span>Ana Sayfa</span>
+      </a>
+      <a class="tab" href="index.html#islerim">
+        <span class="tab-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 8.5h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-10Z" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>İşlerim</span>
+      </a>
+      <a class="tab" href="index.html#profil">
+        <span class="tab-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="9" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M5.5 19.2c1.4-3 3.7-4.5 6.5-4.5s5.1 1.5 6.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Profil</span>
+      </a>
+    </nav>
+  </div>
+  <script src="acil.js"></script>
+</body>
+</html>
