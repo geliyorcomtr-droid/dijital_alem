@@ -59,10 +59,11 @@ export const SLOTS = {
   // Brand logo — HTML 288×96 (CSS height 48, contain); no 2× upscale (single webp+png in HTML)
   '11-logo': { w: 288, h: 96, fit: 'contain', fallback: 'png', scale2x: false },
 
-  // Acil Yardım — hero 361×132 (banner 1024×375); feature chips 28×28 contain
+  // Acil Yardım — hero 361×132 (banner 1024×375); siren crop; feature chips 36×36 contain
   'acil-yardim/banner-acil': { w: 361, h: 132, fit: 'cover' },
-  'acil-yardim/icon-247': { w: 28, h: 28, fit: 'contain' },
-  'acil-yardim/icon-location': { w: 28, h: 28, fit: 'contain' },
-  'acil-yardim/icon-quick': { w: 28, h: 28, fit: 'contain' },
-  'acil-yardim/icon-shield': { w: 28, h: 28, fit: 'contain' },
+  'acil-yardim/siren': { w: 78, h: 114, fit: 'cover' },
+  'acil-yardim/icon-247': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
+  'acil-yardim/icon-location': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
+  'acil-yardim/icon-quick': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
+  'acil-yardim/icon-shield': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
 };

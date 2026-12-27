@@ -53,10 +53,11 @@ Config source of truth: `scripts/image-slots.mjs`.
 | `sosyal-dayanisma/sosyal-dayanisma` | Sosyal & Dayanışma | 361×82 | 722×164 | full-width banner (above Acil Destek) |
 | `acil-destek/*` | Acil Destek | 115×82 | 230×164 | 3 tiles; aspect 115/82 |
 | `11-logo` | Header brand | 288×96 | 576×192 | contain; PNG fallback |
-| `acil-yardim/banner-acil` | Acil Yardım hero | 361×132 | 722×264 | cover; source 1024×375 |
-| `acil-yardim/icon-247` | Acil chip 7/24 | 28×28 | 56×56 | contain |
-| `acil-yardim/icon-location` | Acil chip En Yakın | 28×28 | 56×56 | contain |
-| `acil-yardim/icon-quick` | Acil chip Hızlı Ulaşım | 28×28 | 56×56 | contain |
-| `acil-yardim/icon-shield` | Acil chip Güvenilir | 28×28 | 56×56 | contain |
+| `acil-yardim/banner-acil` | Acil Yardım hero source | 361×132 | 722×264 | cover; source 1024×375 |
+| `acil-yardim/siren` | Acil hero siren crop | 78×114 | 156×228 | cover |
+| `acil-yardim/icon-247` | Acil chip 7/24 | 36×36 | 72×72 | contain; PNG fallback |
+| `acil-yardim/icon-location` | Acil chip En Yakın | 36×36 | 72×72 | contain; PNG fallback |
+| `acil-yardim/icon-quick` | Acil chip Hızlı Ulaşım | 36×36 | 72×72 | contain; PNG fallback |
+| `acil-yardim/icon-shield` | Acil chip Güvenilir | 36×36 | 72×72 | contain; PNG fallback |
 
 Content width reference: `--content: 361px` (phone canvas 393 with 16px side padding).

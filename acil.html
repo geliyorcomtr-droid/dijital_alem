@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=acil3" />
 </head>
 <body>
   <div class="phone-shell" id="app">
@@ -32,22 +32,27 @@
       </header>
 
       <section class="acil-hero" aria-label="Acil durumda yanınızdayız">
-        <picture>
-          <source
-            type="image/webp"
-            srcset="assets/acil-yardim/banner-acil-1x.webp 361w, assets/acil-yardim/banner-acil.webp 722w"
-            sizes="361px"
-          />
-          <img src="assets/acil-yardim/banner-acil.jpg" alt="Acil durumda yanınızdayız! En yakın hizmetlere anında ulaşın." width="361" height="132" />
-        </picture>
+        <div class="acil-hero-main">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="assets/acil-yardim/siren-1x.webp 1x, assets/acil-yardim/siren.webp 2x"
+            />
+            <img class="acil-siren" src="assets/acil-yardim/siren.jpg" alt="" width="78" height="114" />
+          </picture>
+          <div class="acil-hero-copy">
+            <h2>Acil durumda<br>yanınızdayız!</h2>
+            <p>En yakın hizmetlere anında ulaşın.</p>
+          </div>
+        </div>
         <button class="acil-loc-card" type="button" id="useLocation" aria-label="Konumumu kullan">
           <span class="acil-loc-top">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M12 21s6.5-5.2 6.5-11a6.5 6.5 0 1 0-13 0c0 5.8 6.5 11 6.5 11Z" fill="#fff"/>
-              <circle cx="12" cy="10" r="2.2" fill="#c10e12"/>
+              <circle cx="12" cy="10" r="2.2" fill="#b10d12"/>
             </svg>
             <span>Konumumu Kullan</span>
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="m9 6 6 6-6 6" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </span>
@@ -60,7 +65,7 @@
         <article class="acil-chip">
           <picture>
             <source type="image/webp" srcset="assets/acil-yardim/icon-247-1x.webp 1x, assets/acil-yardim/icon-247.webp 2x" />
-            <img src="assets/acil-yardim/icon-247.jpg" alt="" width="28" height="28" />
+            <img src="assets/acil-yardim/icon-247.png" alt="" width="36" height="36" />
           </picture>
           <strong>7/24 Hizmet</strong>
           <span>Her zaman yanınızdayız</span>
@@ -68,7 +73,7 @@
         <article class="acil-chip">
           <picture>
             <source type="image/webp" srcset="assets/acil-yardim/icon-location-1x.webp 1x, assets/acil-yardim/icon-location.webp 2x" />
-            <img src="assets/acil-yardim/icon-location.jpg" alt="" width="28" height="28" />
+            <img src="assets/acil-yardim/icon-location.png" alt="" width="36" height="36" />
           </picture>
           <strong>En Yakın</strong>
           <span>Konuma göre hızlı çözümler</span>
@@ -76,7 +81,7 @@
         <article class="acil-chip">
           <picture>
             <source type="image/webp" srcset="assets/acil-yardim/icon-quick-1x.webp 1x, assets/acil-yardim/icon-quick.webp 2x" />
-            <img src="assets/acil-yardim/icon-quick.jpg" alt="" width="28" height="28" />
+            <img src="assets/acil-yardim/icon-quick.png" alt="" width="36" height="36" />
           </picture>
           <strong>Hızlı Ulaşım</strong>
           <span>Ortalama 15 dk içinde kapınızda</span>
@@ -84,7 +89,7 @@
         <article class="acil-chip">
           <picture>
             <source type="image/webp" srcset="assets/acil-yardim/icon-shield-1x.webp 1x, assets/acil-yardim/icon-shield.webp 2x" />
-            <img src="assets/acil-yardim/icon-shield.jpg" alt="" width="28" height="28" />
+            <img src="assets/acil-yardim/icon-shield.png" alt="" width="36" height="36" />
           </picture>
           <strong>Güvenilir Hizmet</strong>
           <span>Doğrulanmış profesyoneller</span>
@@ -100,8 +105,9 @@
           <article class="acil-item">
             <span class="acil-item-ico" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <circle cx="8.2" cy="12" r="3.4" stroke="#ef1d2a" stroke-width="2"/>
-                <path d="M11.4 12H20v2.2h-2.1V16H16v-1.8h-1.6V16H12.4v-4Z" fill="#ef1d2a"/>
+                <circle cx="8" cy="12" r="3.3" stroke="#ef1d2a" stroke-width="2"/>
+                <path d="M11.2 12H20.2" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+                <path d="M16.4 12v3.1M19.2 12v2.2" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
               </svg>
             </span>
             <div class="acil-item-body">
@@ -129,9 +135,9 @@
           <article class="acil-item">
             <span class="acil-item-ico" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="8" stroke="#ef1d2a" stroke-width="2"/>
-                <circle cx="12" cy="12" r="3" stroke="#ef1d2a" stroke-width="2"/>
-                <path d="M12 4v3M12 17v3M4 12h3M17 12h3" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="8.2" stroke="#ef1d2a" stroke-width="2.2"/>
+                <circle cx="12" cy="12" r="3.1" stroke="#ef1d2a" stroke-width="2"/>
+                <path d="M12 3.8v2.4M12 17.8v2.4M3.8 12h2.4M17.8 12h2.4M6.1 6.1l1.7 1.7M16.2 16.2l1.7 1.7M17.9 6.1l-1.7 1.7M7.8 16.2l-1.7 1.7" stroke="#ef1d2a" stroke-width="1.7" stroke-linecap="round"/>
               </svg>
             </span>
             <div class="acil-item-body">
@@ -159,10 +165,11 @@
           <article class="acil-item">
             <span class="acil-item-ico" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M3.5 15.5h11.2V8.8H8.2L3.5 12.2v3.3Z" fill="#ef1d2a"/>
-                <path d="M14.7 11.2H20l.8 2.2v2.1h-6.1v-4.3Z" fill="#ef1d2a"/>
-                <circle cx="7.2" cy="16.6" r="1.7" fill="#ef1d2a"/>
-                <circle cx="16.8" cy="16.6" r="1.7" fill="#ef1d2a"/>
+                <path d="M3.2 15.2h9.6V9.1H7.4L3.2 12.4v2.8Z" fill="#ef1d2a"/>
+                <path d="M12.8 10.4h4.1l2.4 2.6v2.2h-6.5v-4.8Z" fill="#ef1d2a"/>
+                <path d="M17.6 8.2c1.6 0 2.6 1.2 2.6 2.6" stroke="#ef1d2a" stroke-width="1.7" stroke-linecap="round"/>
+                <circle cx="6.6" cy="16.5" r="1.6" fill="#ef1d2a"/>
+                <circle cx="16.4" cy="16.5" r="1.6" fill="#ef1d2a"/>
               </svg>
             </span>
             <div class="acil-item-body">
@@ -190,8 +197,9 @@
           <article class="acil-item">
             <span class="acil-item-ico" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <rect x="6" y="7" width="12" height="12" rx="2" stroke="#ef1d2a" stroke-width="2"/>
-                <path d="M9 7V5.5h6V7M12 10.2v5.6M9.4 13h5.2" stroke="#ef1d2a" stroke-width="2" stroke-linecap="round"/>
+                <rect x="5.2" y="7.2" width="13.6" height="11.2" rx="2" fill="#ef1d2a"/>
+                <path d="M8.2 7.2V5.6h2.2v1.6M13.6 7.2V5.6h2.2v1.6" stroke="#ef1d2a" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M12 10.2v5.2M9.4 12.8h5.2" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
               </svg>
             </span>
             <div class="acil-item-body">
