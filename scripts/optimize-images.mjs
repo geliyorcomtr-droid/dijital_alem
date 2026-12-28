@@ -165,25 +165,28 @@ async function exportSlot(slotKey, srcPath, slot) {
     }
   }
   const pipeline = () => sharp(input);
+  // sharp pads `contain` with opaque black unless told otherwise
+  const background = { r: 255, g: 255, b: 255, alpha: 0 };
 
   const oneXPath = `${outBase}-1x.webp`;
   const twoXWebp = `${outBase}.webp`;
   const fallbackPath = fallback === 'png' ? `${outBase}.png` : `${outBase}.jpg`;
 
   const twoXWebpBuf = await pipeline()
-    .resize(w2, h2, { fit, position, withoutEnlargement: false })
+    .resize(w2, h2, { fit, position, background, withoutEnlargement: false })
     .webp({ quality: WEBP_QUALITY, effort: 4 })
     .toBuffer();
 
   let fallbackBuf;
   if (fallback === 'png') {
     fallbackBuf = await pipeline()
-      .resize(w2, h2, { fit, position, withoutEnlargement: false })
+      .resize(w2, h2, { fit, position, background, withoutEnlargement: false })
       .png({ compressionLevel: 9 })
       .toBuffer();
   } else {
     fallbackBuf = await pipeline()
-      .resize(w2, h2, { fit, position, withoutEnlargement: false })
+      .resize(w2, h2, { fit, position, background, withoutEnlargement: false })
+      .flatten({ background: '#ffffff' })
       .jpeg({ quality: JPG_QUALITY, mozjpeg: true })
       .toBuffer();
   }
@@ -191,7 +194,7 @@ async function exportSlot(slotKey, srcPath, slot) {
   const written = [];
   if (scale2x) {
     const oneXBuf = await pipeline()
-      .resize(w1, h1, { fit, position, withoutEnlargement: false })
+      .resize(w1, h1, { fit, position, background, withoutEnlargement: false })
       .webp({ quality: WEBP_QUALITY, effort: 4 })
       .toBuffer();
     await writeFileAtomic(oneXPath, oneXBuf);

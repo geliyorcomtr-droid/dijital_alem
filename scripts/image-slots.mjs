@@ -61,7 +61,7 @@ export const SLOTS = {
 
   // Acil Yardım — hero 361×132 (banner 1024×375); siren crop; feature chips 36×36 contain
   'acil-yardim/banner-acil': { w: 361, h: 132, fit: 'cover' },
-  'acil-yardim/siren': { w: 78, h: 114, fit: 'cover' },
+  'acil-yardim/siren': { w: 78, h: 114, fit: 'cover', fallback: 'png' },
   'acil-yardim/icon-247': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
   'acil-yardim/icon-location': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
   'acil-yardim/icon-quick': { w: 36, h: 36, fit: 'contain', fallback: 'png' },

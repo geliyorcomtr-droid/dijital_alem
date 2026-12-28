@@ -54,7 +54,7 @@ Config source of truth: `scripts/image-slots.mjs`.
 | `acil-destek/*` | Acil Destek | 115×82 | 230×164 | 3 tiles; aspect 115/82 |
 | `11-logo` | Header brand | 288×96 | 576×192 | contain; PNG fallback |
 | `acil-yardim/banner-acil` | Acil Yardım hero source | 361×132 | 722×264 | cover; source 1024×375 |
-| `acil-yardim/siren` | Acil hero siren crop | 78×114 | 156×228 | cover |
+| `acil-yardim/siren` | Acil hero siren crop | 78×114 | 156×228 | cover; transparent background, PNG fallback |
 | `acil-yardim/icon-247` | Acil chip 7/24 | 36×36 | 72×72 | contain; PNG fallback |
 | `acil-yardim/icon-location` | Acil chip En Yakın | 36×36 | 72×72 | contain; PNG fallback |
 | `acil-yardim/icon-quick` | Acil chip Hızlı Ulaşım | 36×36 | 72×72 | contain; PNG fallback |
