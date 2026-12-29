@@ -59,5 +59,10 @@ Config source of truth: `scripts/image-slots.mjs`.
 | `acil-yardim/icon-location` | Acil chip En Yakın | 36×36 | 72×72 | contain; PNG fallback |
 | `acil-yardim/icon-quick` | Acil chip Hızlı Ulaşım | 36×36 | 72×72 | contain; PNG fallback |
 | `acil-yardim/icon-shield` | Acil chip Güvenilir | 36×36 | 72×72 | contain; PNG fallback |
+| `acil-yardim/oto-lastik` | Acil list Oto Lastik | 32×32 | 64×64 | contain; PNG fallback |
+| `acil-yardim/cekici` | Acil list Çekici | 32×32 | 64×64 | contain; PNG fallback |
+| `acil-yardim/aku-takviye` | Acil list Akü Takviye | 32×32 | 64×64 | contain; PNG fallback |
+| `acil-yardim/tesisatci` | Acil list Tesisatçı | 32×32 | 64×64 | contain; PNG fallback |
+| `acil-yardim/acil-durum-hatti` | Acil list Acil Durum Hattı | 32×32 | 64×64 | contain; PNG fallback |
 
 Content width reference: `--content: 361px` (phone canvas 393 with 16px side padding).
