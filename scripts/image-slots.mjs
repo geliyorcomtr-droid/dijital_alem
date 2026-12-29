@@ -66,6 +66,7 @@ export const SLOTS = {
   'acil-yardim/icon-location': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
   'acil-yardim/icon-quick': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
   'acil-yardim/icon-shield': { w: 36, h: 36, fit: 'contain', fallback: 'png' },
+  'acil-yardim/cilingir': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
   'acil-yardim/oto-lastik': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
   'acil-yardim/cekici': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
   'acil-yardim/aku-takviye': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
