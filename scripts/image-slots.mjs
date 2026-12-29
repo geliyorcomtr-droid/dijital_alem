@@ -71,5 +71,6 @@ export const SLOTS = {
   'acil-yardim/cekici': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
   'acil-yardim/aku-takviye': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
   'acil-yardim/tesisatci': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
+  'acil-yardim/sigorta': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
   'acil-yardim/acil-durum-hatti': { w: 32, h: 32, fit: 'contain', fallback: 'png' },
 };
