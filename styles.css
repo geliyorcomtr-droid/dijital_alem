@@ -1162,7 +1162,6 @@ img {
 }
 
 .hz-frame {
-  --frame: #d8f2fd;
   background: var(--frame);
   padding: 2px;
   box-sizing: border-box;
@@ -1171,8 +1170,14 @@ img {
 .hz-gap {
   background: #fff;
   padding: 2px;
-  height: 100%;
+  height: auto;
   box-sizing: border-box;
+}
+
+.hz-gap picture,
+.hz-gap img {
+  display: block;
+  width: 100%;
 }
 
 .hz-banner {
@@ -1223,18 +1228,22 @@ img {
   background: #fff;
   border-radius: 14px;
   box-shadow: var(--shadow-card);
-  overflow: hidden;
+  overflow: visible;
   padding-bottom: 6px;
 }
 
 .hz-feat .hz-frame {
   position: relative;
-  border-radius: 14px 14px 0 0;
+  border-radius: 14px;
+  padding: 2px;
+  background: var(--frame);
 }
 
 .hz-feat .hz-gap {
-  border-radius: 12px 12px 0 0;
+  border-radius: 12px;
   overflow: hidden;
+  padding: 2px;
+  background: #fff;
 }
 
 .hz-feat img {
@@ -1331,19 +1340,21 @@ img {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background: var(--frame);
-  border-radius: 14px;
-  padding: 2px 2px 5px;
+  background: transparent;
+  padding: 0;
   color: var(--navy);
-  box-shadow: var(--shadow-card);
-}
-
-.hz-cat[data-ink="light"] {
-  color: #fff;
 }
 
 .hz-cat[hidden] {
   display: none;
+}
+
+.hz-cat .hz-frame {
+  width: 100%;
+  padding: 2px;
+  border-radius: 14px;
+  background: var(--frame);
+  box-shadow: var(--shadow-card);
 }
 
 .hz-cat .hz-gap {
@@ -1366,12 +1377,13 @@ img {
 
 .hz-cat > span:last-child {
   display: block;
-  margin-top: 3px;
+  margin-top: 4px;
   padding: 0 1px;
   font-size: 8px;
   font-weight: 800;
   line-height: 1.15;
   text-align: center;
+  color: var(--navy);
 }
 
 .hz-mark {
