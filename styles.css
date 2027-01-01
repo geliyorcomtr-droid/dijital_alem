@@ -1162,14 +1162,15 @@ img {
 }
 
 .hz-frame {
-  background: var(--frame);
+  border: 1px solid var(--frame);
   padding: 2px;
+  background: #fff;
   box-sizing: border-box;
 }
 
 .hz-gap {
   background: #fff;
-  padding: 2px;
+  padding: 0;
   height: auto;
   box-sizing: border-box;
 }
@@ -1187,7 +1188,7 @@ img {
 }
 
 .hz-banner .hz-gap {
-  border-radius: 16px;
+  border-radius: 15px;
   overflow: hidden;
 }
 
@@ -1235,14 +1236,15 @@ img {
 .hz-feat .hz-frame {
   position: relative;
   border-radius: 14px;
+  border: 1px solid var(--frame);
   padding: 2px;
-  background: var(--frame);
+  background: #fff;
 }
 
 .hz-feat .hz-gap {
-  border-radius: 12px;
+  border-radius: 11px;
   overflow: hidden;
-  padding: 2px;
+  padding: 0;
   background: #fff;
 }
 
@@ -1351,18 +1353,20 @@ img {
 
 .hz-cat .hz-frame {
   width: 100%;
-  padding: 2px;
+  border: 1px solid var(--frame);
+  padding: 2px 2px 3px;
   border-radius: 14px;
-  background: var(--frame);
+  background: #fff;
   box-shadow: var(--shadow-card);
 }
 
 .hz-cat .hz-gap {
   width: 100%;
-  padding: 2px;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
+  padding: 0;
+  border-radius: 11px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   background: #fff;
 }
 
@@ -1375,15 +1379,17 @@ img {
   object-fit: contain;
 }
 
-.hz-cat > span:last-child {
+.hz-cat-label {
   display: block;
-  margin-top: 4px;
-  padding: 0 1px;
-  font-size: 8px;
+  width: 100%;
+  margin-top: 1px;
+  padding: 0;
+  font-size: 9px;
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
   text-align: center;
-  color: var(--navy);
+  color: var(--navy-deep);
 }
 
 .hz-mark {
