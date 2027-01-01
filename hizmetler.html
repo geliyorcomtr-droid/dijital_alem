@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <title>dijital alem — Hizmetler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=hz2" />
+</head>
+<body>
+  <div class="phone-shell" id="app">
+    <main class="page page-hizmetler">
+      <header class="acil-header">
+        <a class="icon-btn" href="index.html" aria-label="Ana Sayfa'ya dön">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M14.5 5.5 8 12l6.5 6.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <div class="acil-header-copy">
+          <h1>Hizmetler</h1>
+          <p>Aksaray'daki tüm hizmetlere kolayca ulaşın</p>
+        </div>
+        <button class="icon-btn bell" type="button" aria-label="Bildirimler">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6.5 9.5a5.5 5.5 0 0 1 11 0c0 3.2.9 4.6 1.5 5.5H5c.6-.9 1.5-2.3 1.5-5.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M10 18.5a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="notif-dot" aria-hidden="true"></span>
+        </button>
+      </header>
+
+      <section class="hz-banner hz-frame" style="--frame:#d8f2fd" aria-label="Aksaray'daki hizmetleri tek noktada keşfedin">
+        <div class="hz-gap">
+          <picture>
+            <source type="image/webp" srcset="assets/hizmetler/banner-1x.webp?v=hz1 1x, assets/hizmetler/banner.webp?v=hz1 2x" />
+            <img src="assets/hizmetler/banner.jpg?v=hz1" alt="Aksaray'daki hizmetleri tek noktada keşfedin" width="353" height="129" />
+          </picture>
+        </div>
+      </section>
+
+      <section class="hz-search" aria-label="Hizmet ara">
+        <div class="search-bar">
+          <svg class="search-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="2"/>
+            <path d="M16.5 16.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input id="hizmetSearch" type="search" placeholder="Hangi hizmeti arıyorsunuz?" aria-label="Hangi hizmeti arıyorsunuz?" />
+          <button class="mic-btn" type="button" aria-label="Sesli arama">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="9" y="3.5" width="6" height="11" rx="3" stroke="currentColor" stroke-width="2"/>
+              <path d="M6.5 11.5a5.5 5.5 0 0 0 11 0M12 17v3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <section class="hz-section" aria-labelledby="oneCikan">
+        <div class="section-head">
+          <h2 id="oneCikan">Öne Çıkan Hizmetler</h2>
+          <a href="#kategoriler" class="link-more">Tümünü Gör ></a>
+        </div>
+        <div class="hz-feat-row">
+          <article class="hz-feat">
+            <div class="hz-frame" style="--frame:#a6d8fa">
+              <div class="hz-gap">
+                <picture>
+                  <source type="image/webp" srcset="assets/hizmetler/one-cikan-dis-1x.webp?v=hz1 1x, assets/hizmetler/one-cikan-dis.webp?v=hz1 2x" />
+                  <img src="assets/hizmetler/one-cikan-dis.jpg?v=hz1" alt="" width="107" height="76" />
+                </picture>
+              </div>
+              <button class="hz-heart" type="button" aria-label="Favorilere ekle">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A3.8 3.8 0 0 1 12 7.2a3.8 3.8 0 0 1 7 3.6C19 15.6 12 20 12 20Z" stroke="currentColor" stroke-width="2"/></svg>
+              </button>
+            </div>
+            <h3>Aksaray Diş Kliniği</h3>
+            <div class="hz-feat-meta"><span>★</span><strong>4.9</strong><span>(326)</span><span>1.2 km</span></div>
+            <div class="hz-feat-foot">
+              <span class="hz-open">Açık</span>
+              <button class="hz-call" type="button" aria-label="Aksaray Diş Kliniği ara">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h2.2l1.1 3.2-1.6 1.1a12.4 12.4 0 0 0 5.9 5.9l1.1-1.6 3.2 1.1v2.2c0 .7-.6 1.3-1.3 1.3A15.2 15.2 0 0 1 5.9 5.1c0-.7.6-1.3 1.3-1.3Z" fill="currentColor"/></svg>
+              </button>
+            </div>
+          </article>
+          <article class="hz-feat">
+            <div class="hz-frame" style="--frame:#a6aab9">
+              <div class="hz-gap">
+                <picture>
+                  <source type="image/webp" srcset="assets/hizmetler/one-cikan-oto-1x.webp?v=hz1 1x, assets/hizmetler/one-cikan-oto.webp?v=hz1 2x" />
+                  <img src="assets/hizmetler/one-cikan-oto.jpg?v=hz1" alt="" width="107" height="76" />
+                </picture>
+              </div>
+              <button class="hz-heart" type="button" aria-label="Favorilere ekle">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A3.8 3.8 0 0 1 12 7.2a3.8 3.8 0 0 1 7 3.6C19 15.6 12 20 12 20Z" stroke="currentColor" stroke-width="2"/></svg>
+              </button>
+            </div>
+            <h3>Aksaray Oto Servis</h3>
+            <div class="hz-feat-meta"><span>★</span><strong>4.8</strong><span>(218)</span><span>2.5 km</span></div>
+            <div class="hz-feat-foot">
+              <span class="hz-open">Açık</span>
+              <button class="hz-call" type="button" aria-label="Aksaray Oto Servis ara">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h2.2l1.1 3.2-1.6 1.1a12.4 12.4 0 0 0 5.9 5.9l1.1-1.6 3.2 1.1v2.2c0 .7-.6 1.3-1.3 1.3A15.2 15.2 0 0 1 5.9 5.1c0-.7.6-1.3 1.3-1.3Z" fill="currentColor"/></svg>
+              </button>
+            </div>
+          </article>
+          <article class="hz-feat">
+            <div class="hz-frame" style="--frame:#d8e6f8">
+              <div class="hz-gap">
+                <picture>
+                  <source type="image/webp" srcset="assets/hizmetler/one-cikan-veteriner-1x.webp?v=hz1 1x, assets/hizmetler/one-cikan-veteriner.webp?v=hz1 2x" />
+                  <img src="assets/hizmetler/one-cikan-veteriner.jpg?v=hz1" alt="" width="107" height="76" />
+                </picture>
+              </div>
+              <button class="hz-heart" type="button" aria-label="Favorilere ekle">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.2A3.8 3.8 0 0 1 12 7.2a3.8 3.8 0 0 1 7 3.6C19 15.6 12 20 12 20Z" stroke="currentColor" stroke-width="2"/></svg>
+              </button>
+            </div>
+            <h3>Pati Veteriner Kliniği</h3>
+            <div class="hz-feat-meta"><span>★</span><strong>4.9</strong><span>(410)</span><span>1.8 km</span></div>
+            <div class="hz-feat-foot">
+              <span class="hz-open">Açık</span>
+              <button class="hz-call" type="button" aria-label="Pati Veteriner Kliniği ara">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.2 3.8h2.2l1.1 3.2-1.6 1.1a12.4 12.4 0 0 0 5.9 5.9l1.1-1.6 3.2 1.1v2.2c0 .7-.6 1.3-1.3 1.3A15.2 15.2 0 0 1 5.9 5.1c0-.7.6-1.3 1.3-1.3Z" fill="currentColor"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="tumKategoriler">
+        <div class="section-head">
+          <h2 id="tumKategoriler">Tüm Hizmet Kategorileri</h2>
+        </div>
+        <div class="hz-cat-grid" id="kategoriler">
+          <a class="hz-cat" href="#saglik" data-ink="light" style="--frame:#e80303" data-label="Sağlık">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/saglik-1x.webp?v=hz1 1x, assets/hizmetler/saglik.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/saglik.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Sağlık</span>
+          </a>
+          <a class="hz-cat" href="#ev-yasam" style="--frame:#fe8703" data-label="Ev &amp; Yaşam">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/ev-yasam-1x.webp?v=hz1 1x, assets/hizmetler/ev-yasam.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/ev-yasam.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Ev &amp; Yaşam</span>
+          </a>
+          <a class="hz-cat" href="#egitim" data-ink="light" style="--frame:#0266e8" data-label="Eğitim &amp; Kurslar">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/egitim-1x.webp?v=hz1 1x, assets/hizmetler/egitim.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/egitim.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Eğitim &amp;<br>Kurslar</span>
+          </a>
+          <a class="hz-cat" href="#cilingir" style="--frame:#fed706" data-label="Çilingir">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/cilingir-1x.webp?v=hz1 1x, assets/hizmetler/cilingir.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/cilingir.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Çilingir</span>
+          </a>
+          <a class="hz-cat" href="#temizlik" data-ink="light" style="--frame:#0188f8" data-label="Temizlik">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/temizlik-1x.webp?v=hz1 1x, assets/hizmetler/temizlik.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/temizlik.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Temizlik</span>
+          </a>
+          <a class="hz-cat" href="#oto" style="--frame:#c4ccda" data-label="Oto Hizmetleri">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/oto-1x.webp?v=hz1 1x, assets/hizmetler/oto.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/oto.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Oto<br>Hizmetleri</span>
+          </a>
+          <a class="hz-cat" href="#evcil-hayvan" style="--frame:#fcc778" data-label="Evcil Hayvan">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/evcil-hayvan-1x.webp?v=hz1 1x, assets/hizmetler/evcil-hayvan.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/evcil-hayvan.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Evcil<br>Hayvan</span>
+          </a>
+          <a class="hz-cat" href="#tamir-bakim" style="--frame:#939bac" data-label="Tamir &amp; Bakım">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/tamir-bakim-1x.webp?v=hz1 1x, assets/hizmetler/tamir-bakim.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/tamir-bakim.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Tamir &amp;<br>Bakım</span>
+          </a>
+          <a class="hz-cat" href="#is-kariyer" data-ink="light" style="--frame:#0187f6" data-label="İş &amp; Kariyer">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/is-kariyer-1x.webp?v=hz1 1x, assets/hizmetler/is-kariyer.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/is-kariyer.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>İş &amp;<br>Kariyer</span>
+          </a>
+          <a class="hz-cat" href="#yeme-icme" style="--frame:#fec806" data-label="Yeme &amp; İçme">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/yeme-icme-1x.webp?v=hz1 1x, assets/hizmetler/yeme-icme.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/yeme-icme.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Yeme &amp;<br>İçme</span>
+          </a>
+          <a class="hz-cat" href="#guzellik" style="--frame:#f7e5d8" data-label="Güzellik &amp; Kişisel Bakım">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/guzellik-1x.webp?v=hz1 1x, assets/hizmetler/guzellik.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/guzellik.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Güzellik &amp;<br>Kişisel Bakım</span>
+          </a>
+          <a class="hz-cat" href="#spor-fitness" data-ink="light" style="--frame:#0157c8" data-label="Spor &amp; Fitness">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/spor-fitness-1x.webp?v=hz1 1x, assets/hizmetler/spor-fitness.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/spor-fitness.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Spor &amp;<br>Fitness</span>
+          </a>
+          <a class="hz-cat" href="#teknik-servis" data-ink="light" style="--frame:#0287f9" data-label="Teknik Servis">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/teknik-servis-1x.webp?v=hz1 1x, assets/hizmetler/teknik-servis.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/teknik-servis.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Teknik<br>Servis</span>
+          </a>
+          <a class="hz-cat" href="#organizasyon" data-ink="light" style="--frame:#f80906" data-label="Organizasyon &amp; Etkinlik">
+            <div class="hz-gap">
+              <picture>
+                <source type="image/webp" srcset="assets/hizmetler/organizasyon-1x.webp?v=hz1 1x, assets/hizmetler/organizasyon.webp?v=hz1 2x" />
+                <img src="assets/hizmetler/organizasyon.png?v=hz1" alt="" width="58" height="58" />
+              </picture>
+            </div>
+            <span>Organizasyon &amp;<br>Etkinlik</span>
+          </a>
+          <a class="hz-cat" href="#diger" style="--frame:#ff8a1a" data-label="Diğer Hizmetler">
+            <div class="hz-gap">
+              <span class="hz-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </div>
+            <span>Diğer<br>Hizmetler</span>
+          </a>
+        </div>
+        <p class="hz-empty" id="hzEmpty">Eşleşen hizmet bulunamadı.</p>
+      </section>
+    </main>
+
+    <nav class="tabbar" aria-label="Ana navigasyon">
+      <a class="tab tab-acil" href="acil.html">
+        <span class="tab-ico acil" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M7 14h10l1.2 3.5H5.8L7 14Z" fill="#EF4444"/>
+            <path d="M8.5 14 10 7h4l1.5 7" stroke="#EF4444" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M12 4v2.5M8 5.5l1.2 1.8M16 5.5l-1.2 1.8" stroke="#EF4444" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Acil</span>
+      </a>
+      <a class="tab" href="index.html#kesfet">
+        <span class="tab-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/>
+            <path d="m9.2 14.5 1.5-5.3 5.3-1.5-1.5 5.3-5.3 1.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>Keşfet</span>
+      </a>
+      <a class="tab tab-home" href="index.html">
+        <span class="home-fab" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M4.5 11.2 12 4.8l7.5 6.4V19a1.5 1.5 0 0 1-1.5 1.5h-4.2v-5.2h-3.6V20.5H6A1.5 1.5 0 0 1 4.5 19v-7.8Z" fill="#fff"/>
+          </svg>
+        </span>
+        <span>Ana Sayfa</span>
+      </a>
+      <a class="tab" href="index.html#islerim">
+        <span class="tab-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M5 8.5h14v10a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-10Z" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>İşlerim</span>
+      </a>
+      <a class="tab" href="index.html#profil">
+        <span class="tab-ico" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="9" r="3.2" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M5.5 19.2c1.4-3 3.7-4.5 6.5-4.5s5.1 1.5 6.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span>Profil</span>
+      </a>
+    </nav>
+  </div>
+  <script src="hizmetler.js"></script>
+</body>
+</html>

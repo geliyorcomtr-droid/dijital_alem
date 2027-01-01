@@ -66,5 +66,8 @@ Config source of truth: `scripts/image-slots.mjs`.
 | `acil-yardim/tesisatci` | Acil list Tesisatçı | 32×32 | 64×64 | contain; PNG fallback |
 | `acil-yardim/sigorta` | Acil list Sigorta | 32×32 | 64×64 | contain; PNG fallback |
 | `acil-yardim/acil-durum-hatti` | Acil list Acil Durum Hattı | 32×32 | 64×64 | contain; PNG fallback |
+| `hizmetler/banner` | Hizmetler banner | 353×129 | 706×258 | cover; 361 frame with 2px color + 2px white |
+| `hizmetler/one-cikan-*` | Öne Çıkan cards | 107×76 | 214×152 | cover; 115 card frame |
+| `hizmetler/saglik` and category icons | Kategori tiles | 58×58 | 116×116 | contain; PNG fallback; outer white knocked out |
 
 Content width reference: `--content: 361px` (phone canvas 393 with 16px side padding).
