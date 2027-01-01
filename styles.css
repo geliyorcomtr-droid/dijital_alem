@@ -1339,9 +1339,11 @@ img {
 .hz-cat {
   --frame: #94a3b8;
   min-width: 0;
+  width: 100%;
+  height: 88px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch;
   background: transparent;
   padding: 0;
   color: var(--navy);
@@ -1353,15 +1355,19 @@ img {
 
 .hz-cat .hz-frame {
   width: 100%;
+  height: 100%;
   border: 1px solid var(--frame);
   padding: 2px 2px 3px;
   border-radius: 14px;
   background: #fff;
   box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
 }
 
 .hz-cat .hz-gap {
   width: 100%;
+  height: 100%;
   padding: 0;
   border-radius: 11px;
   display: flex;
@@ -1370,19 +1376,23 @@ img {
   background: #fff;
 }
 
-.hz-cat img,
-.hz-cat .hz-mark {
+.hz-cat img {
   width: 100%;
   height: auto;
   aspect-ratio: 1;
   max-width: 100%;
+  max-height: 58px;
   object-fit: contain;
+  flex: 0 0 auto;
 }
 
 .hz-cat-label {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  margin-top: 1px;
+  min-height: 20px;
+  margin-top: auto;
   padding: 0;
   font-size: 9px;
   font-weight: 800;
@@ -1390,24 +1400,6 @@ img {
   letter-spacing: -0.03em;
   text-align: center;
   color: var(--navy-deep);
-}
-
-.hz-mark {
-  display: grid;
-  grid-template-columns: 18px 18px;
-  grid-template-rows: 18px 18px;
-  gap: 5px;
-  width: 41px;
-  height: 41px;
-  padding: 0;
-}
-
-.hz-mark i {
-  display: block;
-  width: 18px;
-  height: 18px;
-  border-radius: 5px;
-  background: #ff8a1a;
 }
 
 .hz-empty {

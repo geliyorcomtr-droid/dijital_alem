@@ -93,4 +93,5 @@ export const SLOTS = {
   'hizmetler/spor-fitness': { w: 58, h: 58, fit: 'contain', fallback: 'png' },
   'hizmetler/teknik-servis': { w: 58, h: 58, fit: 'contain', fallback: 'png' },
   'hizmetler/organizasyon': { w: 58, h: 58, fit: 'contain', fallback: 'png' },
+  'hizmetler/diger-hizmetler': { w: 58, h: 58, fit: 'contain', fallback: 'png' },
 };
