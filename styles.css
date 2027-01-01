@@ -1386,6 +1386,20 @@ img {
   flex: 0 0 auto;
 }
 
+.hz-cat[data-label="Diğer Hizmetler"] picture {
+  display: flex;
+  justify-content: center;
+}
+
+.hz-cat[data-label="Diğer Hizmetler"] img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 58px;
+  object-fit: contain;
+  object-position: center;
+}
+
 .hz-cat-label {
   display: flex;
   align-items: center;
