@@ -1225,19 +1225,18 @@ img {
 }
 
 .hz-feat {
+  position: relative;
   min-width: 0;
   background: #fff;
   border-radius: 14px;
   box-shadow: var(--shadow-card);
   overflow: visible;
-  padding-bottom: 6px;
+  padding: 2px 2px 4px;
 }
 
-.hz-feat .hz-frame {
-  position: relative;
-  border-radius: 14px;
+.hz-feat.hz-frame {
   border: 1px solid var(--frame);
-  padding: 2px;
+  padding: 2px 2px 4px;
   background: #fff;
 }
 
@@ -1272,20 +1271,19 @@ img {
 }
 
 .hz-feat h3 {
-  margin: 5px 6px 0;
+  margin: 4px 4px 0;
   font-family: var(--font-display);
   font-size: 9px;
   font-weight: 800;
   line-height: 1.2;
   color: var(--navy);
-  min-height: 22px;
 }
 
 .hz-feat-meta {
   display: flex;
   align-items: center;
   gap: 4px;
-  margin: 2px 6px 0;
+  margin: 1px 4px 0;
   color: #64748b;
   font-size: 8px;
   font-weight: 700;
@@ -1301,7 +1299,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin: 5px 6px 0;
+  margin: 3px 4px 0;
 }
 
 .hz-open {
@@ -1409,11 +1407,11 @@ img {
   margin-top: auto;
   padding: 0;
   font-size: 9px;
-  font-weight: 800;
+  font-weight: 900;
   line-height: 1.1;
   letter-spacing: -0.03em;
   text-align: center;
-  color: var(--navy-deep);
+  color: #020617;
 }
 
 .hz-empty {
